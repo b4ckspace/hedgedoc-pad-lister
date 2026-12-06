@@ -7,7 +7,7 @@ from flask_sqlalchemy import SQLAlchemy
 from sqlalchemy import ForeignKey
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
 
-SCHEMA_VERSION = "20220901102800-convert-history-to-longtext.js"
+SCHEMA_VERSION = "20261113000002-user-email-unique.js"
 
 
 class Base(DeclarativeBase):

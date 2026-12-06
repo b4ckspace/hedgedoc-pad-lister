@@ -14,7 +14,7 @@ services:
       - 127.0.0.1:8000:8000
 
   db:
-    image: postgres:17-alpine
+    image: postgres:19-alpine
     restart: unless-stopped
     environment:
       POSTGRES_PASSWORD: unsicher123
@@ -24,7 +24,7 @@ services:
       - database:/var/lib/postgresql/data
 
   pad:
-    image: quay.io/hedgedoc/hedgedoc:1.10.2-alpine
+    image: quay.io/hedgedoc/hedgedoc:1.12.3-alpine
     restart: unless-stopped
     depends_on:
       - db
