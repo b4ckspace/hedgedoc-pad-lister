@@ -31,19 +31,20 @@ Start database and HedgeDoc:
 
 ```
 docker compose up -d db pad
+export FLASK_SQLALCHEMY_DATABASE_URI="postgresql+psycopg://postgres:unsicher123@localhost/postgres"
 ```
 
 *Or,* if you prefer using MariaDB:
 
 ```
 docker compose -f compose.mariadb.yaml up -d db pad
+export FLASK_SQLALCHEMY_DATABASE_URI="mysql+pymysql://mariadb:unsicher123@localhost/mariadb"
 ```
 
 Run app in debug mode:
 
 ```
 export FLASK_BASE_URL="http://localhost:3000/"
-export FLASK_SQLALCHEMY_DATABASE_URI="postgresql://postgres:unsicher123@localhost/postgres"
 export FLASK_TIME_ZONE="Europe/Berlin"
 env/bin/flask --app hedgedoc_pad_lister run --debug
 ```
