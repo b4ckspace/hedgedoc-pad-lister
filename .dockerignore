@@ -1,8 +1,10 @@
 **/.git*
 **/__pycache__
 .dockerignore
+.editorconfig
 .isort.cfg
 Dockerfile
 README.md
-compose.yaml
+compose*.yaml
 env
+renovate.json*
