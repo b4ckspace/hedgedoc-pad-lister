@@ -1,4 +1,4 @@
-FROM python:3.15-alpine
+FROM python:3.15.2-alpine
 
 RUN adduser -h /app -D padlister
 
@@ -7,7 +7,9 @@ WORKDIR /app
 
 ENV PATH="$PATH:/app/.local/bin"
 
-RUN pip --no-cache-dir install gunicorn
+# renovate: datasource=pypi depName=gunicorn
+ARG GUNICORN_VERSION="27.0.1"
+RUN pip --no-cache-dir install "gunicorn==${GUNICORN_VERSION}"
 
 COPY requirements.txt ./
 RUN pip --no-cache-dir install -r requirements.txt
