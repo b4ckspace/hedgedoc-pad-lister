@@ -4,7 +4,6 @@
   "extends": [
     "customManagers:dockerfileVersions",
   ],
-  "gitAuthor": "Renovate Bot <renovate@email.invalid>",
   "labels": [
     "renovate",
   ],
