@@ -12,8 +12,8 @@ Build and run the Docker container:
 docker build -t hedgedoc-pad-lister .
 docker run -d \
     -e 'FLASK_BASE_URL=http://hedgedoc.example.com' \
-    -e 'FLASK_SQLALCHEMY_DATABASE_URI=postgresql://user:pass@host/db' \
     -e 'FLASK_TIME_ZONE=Europe/Berlin' \
+    -e 'FLASK_SQLALCHEMY_DATABASE_URI=protocol://user:pass@host/db' \
     -p 127.0.0.1:8000:8000 \
     hedgedoc-pad-lister
 ```
@@ -31,6 +31,12 @@ Start database and HedgeDoc:
 
 ```
 docker compose up -d db pad
+```
+
+*Or,* if you prefer using MariaDB:
+
+```
+docker compose -f compose.mariadb.yaml up -d db pad
 ```
 
 Run app in debug mode:
