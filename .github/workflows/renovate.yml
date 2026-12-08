@@ -4,7 +4,7 @@ name: Renovate
 
 on:
   schedule:
-    - cron: "3 * * * *"
+    - cron: "57 * * * *"
 
   workflow_dispatch:
 
