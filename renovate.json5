@@ -18,6 +18,10 @@
       "addLabels": ["docker"],
     },
     {
+      "matchManagers": ["docker-compose", "github-actions"],
+      "commitMessageSuffix": "[ci skip]",
+    },
+    {
       "matchManagers": ["github-actions"],
       "addLabels": ["actions"],
     },
