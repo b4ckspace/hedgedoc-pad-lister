@@ -24,7 +24,7 @@ services:
       - postgres:/var/lib/postgresql
 
   pad:
-    image: quay.io/hedgedoc/hedgedoc:1.12.3-alpine@sha256:e191931cc628de2c449d656f3ad48d19e170213c2c9eddb5d45d94d91f3b873c
+    image: quay.io/hedgedoc/hedgedoc:1.12.3-alpine@sha256:2d1e397a66b4d685491608cfe281b03669f677e014e45a993a8adb5325e23e1e
     restart: unless-stopped
     depends_on:
       - db
